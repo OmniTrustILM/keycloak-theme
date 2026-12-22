@@ -29,3 +29,5 @@ jobs:
       image: ilm/keycloak-theme
       cache-scope: keycloak-theme
       pre-build: none
+      build-args: |
+        APK_UPGRADE_RUN=${{ github.run_id }}-${{ github.run_attempt }}
